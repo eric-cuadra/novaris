@@ -1,0 +1,45 @@
+Use case: infographic-diagram.
+Create ONE polished high resolution Spanish educational infographic for a student explaining the REAL architecture of the Novaris web project. This must be a precise, readable branching architecture TREE, not a literal botanical tree. Landscape 16:10 or 3:2, white background, crisp flat vector-like graphic rendered as a bitmap, dark navy typography, restrained color coding per branch, generous margins and ample spacing. No decorative clutter, no photorealism, no watermark. Prioritize correct readable text and unequivocal connector relationships.
+
+Title verbatim: "Arquitectura del proyecto Novaris"
+Subtitle: "Árbol de módulos y componentes"
+
+TREE:
+One root card centered at top: "NOVARIS" with small subtitle "Aplicación web".
+From that root, draw a clear orthogonal branching bus to EXACTLY FIVE sibling module cards in one row. Each has a distinct colored top header, an icon and smaller folder or file label, and vertical small branch connectors to its functionality labels. Parent folders must stay readable and spelled exactly.
+
+Branch 1:
+Header "Sitio público"
+Folder "empresa/"
+Leaves: "Inicio", "Servicios", "Nosotros", "Contacto", "Idiomas".
+Small file label at bottom: "inicio.html".
+
+Branch 2:
+Header "Acceso y perfil"
+Small label "Archivos en la raíz"
+Leaves in exact pairs (function on first line, filename on second smaller line):
+"Inicio de sesión" / "login.php"
+"Registro" / "registrarse.php"
+"Mi perfil" / "perfil.php"
+
+Branch 3:
+Header "Administrador"
+Folder "admin_paginas/"
+Leaves: "Panel general", "Usuarios y roles", "Técnicos", "Inventario", "Áreas y marcas", "Asignación de tickets", "Mesa de ayuda".
+
+Branch 4:
+Header "Técnico"
+Folder "tecnico_paginas/"
+Leaves: "Panel de trabajo", "Tickets asignados", "Diagnóstico y solución", "Historial de trabajos", "Consulta de equipos".
+
+Branch 5:
+Header "Solicitante"
+Folder "solicitantes_paginas/"
+Leaves: "Panel personal", "Crear tickets", "Mis tickets", "Mis equipos".
+
+Below the tree leave a visual gap, then add a shared infrastructure band clearly separate from the five branches. Two wide clean cards:
+Left card header "Interfaz compartida", body "HTML · CSS · JavaScript" then smaller "Temas claro y oscuro · Imagenes/".
+Right card header "Persistencia del sistema interno", body "PHP → conexion.php → MySQLi → MariaDB" then database cylinder icon labelled "sistema_gestion_ti". Draw dashed connector lines from the access, administrator, technician and requester module cards to this persistence band, never from the public website. Route dashed connectors unobtrusively below module cards so they do not cross text or obscure the tree. The database is infrastructure, NEVER drawn as an actual folder in the file tree.
+
+Bottom small caption verbatim: "Ramas: organización de módulos. Líneas punteadas: acceso a los datos."
+Keep all headings and labels Spanish with correct accents, preserve exact underscores and spelling of actual folder names. Do not add APIs, microservices, frameworks, chatbot, mobile apps, cloud services, automatic deployment, email sending, or functionality not in this specification. The visual should let a class understand the five branches and common database in less than a minute.
